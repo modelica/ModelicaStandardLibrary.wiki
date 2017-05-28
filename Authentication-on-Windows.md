@@ -1,5 +1,3 @@
-# Git/GitHub Authentication on Windows #
-
 The following approach is recommended for git/github authentication on Windows:
 
 1. When cloning a repository from github, use "**Clone with HTTPS**"
