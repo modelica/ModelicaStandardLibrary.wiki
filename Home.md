@@ -1,0 +1,2 @@
+# Modelica Wiki
+This Wiki collects information how to further develop and maintain this repository (the Modelica Standard Library).
