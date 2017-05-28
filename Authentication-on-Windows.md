@@ -11,9 +11,9 @@ The following approach is recommended for git/github authentication on Windows:
 If the above simple approach does not work, try the following:
 
 - The wincred credential helper utilizes a Windows service and stores
-  usernames and passwords here:
+  usernames and passwords here (prefixed with git:):
 
-      English: Control Panel\User Accounts and Family Safety\Credential Manager (prefixed with git:).
+      English: Control Panel\User Accounts and Family Safety\Credential Manager.
       German: Systemsteuerung\Benutzerkonten\Anmeldeinformationsverwaltung
 
   Delete all entries starting with "git:" and then redo steps 2-4 above.
