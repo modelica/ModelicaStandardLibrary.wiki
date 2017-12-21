@@ -27,16 +27,17 @@ When changing from svn to git/github there are some important features of svn th
    URL for your *svn client*. As a result, the selected branch is stored in the desired location and
    standard commit and update functions of svn can be used to synchronize with the repository in github.
 
-As mentioned above, *git-lfs* solves the problem of large files, especially of binary files in git/github.
+As mentioned above, *git-lfs* solves the problem of large files, especially of binary files in github.
 Basically, *git-lfs* turns git from a distributed version management system to a version management system
 with central repositories *for selected file types*. This means that for the selected file types, the files
 are physically stored in one location (for example in github) and in the working copy (selected via
-"Switch ..."), but not in the local repository of the user (containing all branches and history). In the latter
+"Switch ..."), but *not* in the local repository of the user (containing all branches and history). In the latter
 case, only the path names of the files are stored, but not the files itself. Since there is now a central
 repository again (for the selected file types), it is also possible to lock these files, as in svn. 
+A good description and tutorial of git-lfs is [here](https://www.atlassian.com/git/tutorials/git-lfs).
 So, to summarize, think of *git-lfs* as *svn* for selected file types.
 
 *Git-lfs* is a separate software that is used on a command line. Starting with version 2.13.0, it is 
-included in *Git for Windows" (so does not need to be installed separately). It might not yet be 
-supported by all GUI clients for git (e.g. it is not yet supported by TortoiseGit). It is however supported 
-by Sourcetree.
+included in [Git for Windows](https://git-scm.com/download/win), so does not need to be installed separately.
+It might not yet be supported by all GUI clients for git (e.g. it is not yet supported by TortoiseGit).
+It is however supported by [Sourcetree](https://www.sourcetreeapp.com/).
