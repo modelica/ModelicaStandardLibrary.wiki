@@ -3,3 +3,4 @@ This Wiki collects information how to further develop and maintain this reposito
 
 * [GUI clients for git on Windows](https://github.com/modelica/Modelica/wiki/GUI-Clients-for-Windows).
 * [Repository authentication on Windows](https://github.com/modelica/Modelica/wiki/Authentication-on-Windows).
+* [Git/github issues from svn perspective](https://github.com/modelica/Modelica/wiki/Git-issues-from-svn-perspective).
