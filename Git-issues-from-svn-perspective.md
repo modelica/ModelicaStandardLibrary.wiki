@@ -11,7 +11,7 @@ When changing from svn to git/github there are some important features of svn th
 2. **Binary files cannot be practically handled in git** (-> use git-lfs)\
    Git is a distributed version control system. Therefore, a user has a local copy of a complete repository,
    *including all branches and the whole history*. When storing a binary file, such as a Word document,
-   git cannot compress much, and therefore every commit basically stores another copy of the binary file.
+   git cannot compress much, and therefore every commit basically stores another copy of the binary file. This is essentially the same situation as with Subversion (try to avoid binary files, i.e. use Markup-documents in .md format instead of Word-docx files for simple meeting protocols, which GitHub can show and format directly)
    If binary files are large, the local memory consumption and the "push"-time can become excessive.\
    *This can be fixed by using git-lfs (git Large File System), see below*.
 
