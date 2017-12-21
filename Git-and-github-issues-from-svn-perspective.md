@@ -40,4 +40,4 @@ So, to summarize, think of *git-lfs* as *svn* for selected file types.
 *Git-lfs* is a separate software that is used on a command line. Starting with version 2.13.0, it is 
 included in [Git for Windows](https://git-scm.com/download/win), so does not need to be installed separately.
 It might not yet be supported by all GUI clients for git (e.g. it is not yet supported by TortoiseGit).
-It is however supported by [Sourcetree](https://www.sourcetreeapp.com/).
+It is, however, supported by [Sourcetree](https://www.sourcetreeapp.com/).
