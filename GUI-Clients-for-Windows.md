@@ -11,4 +11,4 @@ There are several **Graphical User Interfaces** for git available under Windows,
    integrated in the Windows Explorer browser and allows very quick basic operations
    (e.g. commit to local repository and push at once to remote repository). Since the file tree is visible
    with icon overlays in Windows Explorer, it is simple to manage repositories with many files.
-
+3. [SmartGit](http://www.syntevo.com/smartgit/) (commercial; administrator rights needed for the installation) Very powerful software that facilitates different GIT-workflows, including tools for resolving nasty merge problems when re-integrating forks/branches with its own conflict solver. Cross-platform software, so you don't have to learn different GIT clients when you work on Linux/Windows/Mac, concurrently.
