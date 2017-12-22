@@ -15,17 +15,28 @@ When changing from svn to git/github there are some important features of svn th
    If binary files are large, the local memory consumption and the "push"-time can become excessive.\
    *This can be fixed by using git-lfs (git Large File System), see below*.
 
-3. **Holding several branches in the file system** (-> use download ZIP or svn checkout)\
+3. **Holding several branches in the file system** (-> use multiple clones or multiple worktrees)\
    Sometimes one has to merge branches manually together. In svn it is usual in this case to "checkout" or
    "export" the different branches into different locations of the file system, and then perform the
-   merge. In git, only one local copy of one of the branches is available in the file system
-   (selected via "Switch ..."). If two local copies of different branches are needed in the file system,
-   one simple way is to click on the "Clone or download" button in github, select "Download ZIP",
-   and store the current version of the seleted branch on the desired location in the file system.\
-   If this feature is needed more often, it might be simpler to use the *svn checkout* feature
-   of github: Select the URL from the github "Clone or download" button and make *"checkout"* with this
-   URL for your *svn client*. As a result, the selected branch is stored in the desired location and
-   standard commit and update functions of svn can be used to synchronize with the repository in github.
+   merge. In a git repository, normally only one working tree of one of the branches is available in the file
+   system at a time (selected via ``git checkout``, or e.g. "Switch ..." in GUI tools).  This working tree is
+   called the main working tree.
+
+   If two or more working trees of different branches are needed in the file system at the same time, this is
+   done through linked working trees, which are working trees residing outside of the main working tree/repository,
+   but linked to the same local repository.  Linked working trees are added via the ``git worktree add`` command.
+
+   If working with GUI clients that do not (fully) support linked working trees, an alternative is to clone the
+   local (or remote) repository into a second repository, which of course has a second main working tree.  It is
+   not unusual to work with multiple local clones of a remote repository, in order to work on seperate branches
+   at the same time, etc.
+
+   If one only needs access to the files, e.g. for manual diffing, etc., then one can also use the ``git archive``
+   command (or related GUI commands, like Export/Archive...) to export a branch as a ZIP archive locally.
+
+   Another way to do the latter (though redownloading from GitHub) is to click on the "Clone or download" button
+   in github, select "Download ZIP", and store the current version of the seleted branch on the desired location 
+   in the file system.
 
 As mentioned above, *git-lfs* solves the problem of large files, especially of binary files in github.
 Basically, *git-lfs* turns git from a distributed version management system to a version management system
