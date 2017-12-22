@@ -19,4 +19,4 @@ There are several **Graphical User Interfaces** for git available under Windows,
    or personal use; does not need administrator rights) GitKraken is a Git client built on Electron, allowing it
    to run natively on Windows, Mac and Linux desktop systems. Enjoy the same luxurious experience across all 
    three! It comes with a [multitude of tutorials](https://blog.axosoft.com/learning-git-with-gui/) and how to 
-   use it.
+   use it. It is tightly integrated with the most common Git hosters (GitHub, GitHub Enterprise, GitLab, BitBucket) and allows you create and manage things like pull-requests, git-lfs, and submodules from within GitKraken.
