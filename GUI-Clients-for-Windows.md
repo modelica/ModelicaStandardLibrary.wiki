@@ -1,4 +1,4 @@
-There are several **Graphical User Interfaces** for git available under Windows, see for example [this list](https://git-scm.com/download/gui/windows). Note, you can use several tools on the same repository. Subjective recommendation to use the following two GUI tools:
+There are several **Graphical User Interfaces** for git available under Windows, see for example [this list](https://git-scm.com/download/gui/windows). Note, you can use several tools on the same repository. Subjective recommendation to use the following GUI tools:
 1. [SourceTree](https://www.sourcetreeapp.com/) (free; no administrator rights needed for the installation;
    however SourceTree utilizes .NET and if the "right" .NET version is not present, it must
    be installed and this installation requires administrator rights).  
