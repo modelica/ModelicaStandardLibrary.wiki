@@ -1,0 +1,23 @@
+When creating a new release then these are the normal steps one should take. 
+
+1. Checkout the `master` branch and make sure it is in sync with the official `upstream` repository https://github.com/modelica/ModelicaStandardLibrary
+   ```sh
+	$ git checkout master
+	$ git pull upstream
+	```
+2. Tag the release and also annotate the tag at the same time with some meaningful message. Do *not* push the tag yet.
+	```sh
+	$ git tag -a -m "Tag the final release 3.2.3 of the Modelica Standard Library" v3.2.3
+	```
+3. Generate a zip archive of the tagged version. Thanks to the settings in the `.gitattributes` file this will
+	- fill in place holders like `revisionId` automatically
+	- ignore developer files and libraries
+	```sh
+	$ git archive --format=zip -o /ModelicaStandardLibrary_v3.2.3.zip v3.2.3
+  	```
+4. Double check the created zip file and if satisfied push the tag to upstream
+	```sh
+	$ git push --tags v3.2.3 
+  	```
+5. Go to the [Releases](../releases) page and edit the pushed tag and add the created zip file as an asset.
+
