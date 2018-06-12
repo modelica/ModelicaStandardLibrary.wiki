@@ -7,7 +7,7 @@ When creating a new release then these are the normal steps one should take.
 	```
 2. Tag the release and also annotate the tag at the same time with some meaningful message. Do *not* push the tag yet.
 	```sh
-	$ git tag -a -m "Tag the final release 3.2.3 of the Modelica Standard Library" v3.2.3
+	$ git tag -a -m "Final release 3.2.3 of the Modelica Standard Library" v3.2.3
 	```
 3. Generate a zip archive of the tagged version. Thanks to the settings in the `.gitattributes` file this will
 	- fill in place holders like `revisionId` automatically
