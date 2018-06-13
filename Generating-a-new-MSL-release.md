@@ -1,5 +1,6 @@
 When creating a new release then these are the normal steps one should take. The guidelines below take `v3.2.3` as an example version.
 
+## Manual work flow
 1. Checkout the `master` branch and make sure it is in sync with the official `upstream` repository https://github.com/modelica/ModelicaStandardLibrary
    ```sh
 	$ git checkout master
@@ -27,4 +28,5 @@ When creating a new release then these are the normal steps one should take. The
 6. For final releases also the HTML help needs to be created and added under `Modelica 3.2.3/Resources/help/`. 
 7. Go to the [Releases](../releases) page and edit the pushed tag and add the created zip file as an asset.
 
+## Automated generation
 All the steps above can be automated using scripts provided in *coming soon*.
