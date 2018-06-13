@@ -23,7 +23,7 @@ When creating a new release then these are the normal steps one should take. The
 5. The directories inside the zip archive need to be renamed:
 	- `Modelica` &rarr; `Modelica 3.2.3`
 	- `ModelicaServices` &rarr; `ModelicaServices 3.2.3`
-	- `ModelicaReference` &rarr; `ModelicaRefrence 3.2.3`
+	- `ModelicaReference` &rarr; `ModelicaReference 3.2.3`
 6. For final releases also the HTML help needs to be created and added under `Modelica 3.2.3/Resources/help/`. 
 7. Go to the [Releases](../releases) page and edit the pushed tag and add the created zip file as an asset.
 
