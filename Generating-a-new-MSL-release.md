@@ -29,4 +29,4 @@ When creating a new release then these are the normal steps one should take. The
 7. Go to the [Releases](../releases) page and edit the pushed tag and add the created zip file as an asset.
 
 ## Automated generation
-All the steps above can be automated using scripts provided in *coming soon*.
+All the steps above can be automated using scripts provided in https://github.com/modelica-tools/msl-release.
