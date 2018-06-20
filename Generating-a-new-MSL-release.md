@@ -25,8 +25,11 @@ When creating a new release then these are the normal steps one should take. The
 	- `Modelica` &rarr; `Modelica 3.2.3`
 	- `ModelicaServices` &rarr; `ModelicaServices 3.2.3`
 	- `ModelicaReference` &rarr; `ModelicaReference 3.2.3`
-6. For final releases also the HTML help needs to be created and added under `Modelica 3.2.3/Resources/help/`. 
-7. Go to the [Releases](../releases) page and edit the pushed tag and add the created zip file as an asset.
+6. Some test-only libraries should not be shipped with the release and need to be removed from the zip file:
+	- `ModelicaTest`
+	- `ModelicaTestOverdetermined.mo`
+7. For final releases also the HTML help needs to be created and added under `Modelica 3.2.3/Resources/help/`. 
+8. Go to the [Releases](../releases) page and edit the pushed tag and add the created zip file as an asset.
 
 ## Automated generation
 All the steps above can be automated using scripts provided in https://github.com/modelica-tools/msl-release.
