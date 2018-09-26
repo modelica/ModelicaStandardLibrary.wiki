@@ -12,7 +12,6 @@ When creating a new release then these are the normal steps one should take. The
 	```
 3. Generate a zip archive of the tagged version. Thanks to the settings in the `.gitattributes` file this will
 	- fill in place holders like `revisionId` automatically
-	- ignore developer files and libraries
 	```sh
 	$ git archive --format=zip -o /tmp/ModelicaStandardLibrary_v3.2.3.zip v3.2.3
   	```
