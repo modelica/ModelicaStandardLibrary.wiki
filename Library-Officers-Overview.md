@@ -6,5 +6,15 @@ This is a collection of links for library officers as an contribution aid.
 * [Contribution guide](https://github.com/modelica/ModelicaStandardLibrary/blob/master/CONTRIBUTING.md)
 * [Open reviews](https://github.com/pulls/review-requested)
 * [Assigned issues](https://github.com/pulls/assigned)
-* [Read access for reference results](https://svn.modelica.org/projects/RegressionTesting/AccessInfo/read-access/README.html)
-* Current project status: Filter incoming mails for [map-lib] to read about the current project (release) status and read the mails
+
+## Reference results
+
+Reference results for the Modelica and ModelicaTest are available:
+*  on MA server with SSH login: [Access info](​https://svn.modelica.org/projects/RegressionTesting/AccessInfo/read-access/README.html)
+* on [SVN](​​https://svn.modelica.org/projects/RegressionTesting/ReferenceResults/MSL/trunk) (only CSV, not MAT files) 
+
+### History
+
+They have been generated with Dymola 2014 FD01 and MSL v3.2.1+build.4.
+Updates and new examples/results have been added for MSL v3.2.2+build.0-beta.2 (using Dymola 2017 Dev 4)
+Dymola 2019 is currently used for production of reference results for MSL v3.2.3.
