@@ -7,6 +7,7 @@ This is a collection of links for library officers as an contribution aid.
 * [Open reviews](https://github.com/pulls/review-requested)
 * [Assigned issues](https://github.com/issues/assigned)
 * [Assigned pull requests](https://github.com/pulls/assigned)
+* Current project status: Filter incoming mails for [map-lib] to read about the current project (release) status and read the mails
 
 ## Reference results
 
