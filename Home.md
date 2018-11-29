@@ -5,3 +5,4 @@ This Wiki collects information how to further develop and maintain this reposito
 * [Repository authentication on Windows](https://github.com/modelica/Modelica/wiki/Authentication-on-Windows).
 * [Git/github issues from svn perspective](https://github.com/modelica/Modelica/wiki/Git-issues-from-svn-perspective).
 * [References, how-tos and tutorials to git](https://github.com/modelica/ModelicaStandardLibrary/wiki/References,-how-tos-and-tutorials-to-git)
+* [Library Officers Overview](Library-Officers-Overview)
