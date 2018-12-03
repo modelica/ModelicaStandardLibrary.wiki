@@ -20,5 +20,5 @@ Reference results for Modelica and ModelicaTest are available:
 ### History
 
 They have been generated with Dymola 2014 FD01 and MSL v3.2.1+build.4.
-Updates and new examples/results have been added for MSL v3.2.2+build.0-beta.2 (using Dymola 2017 Dev 4)
+Updates and new examples/results have been added for MSL v3.2.2+build.0-beta.2 (using Dymola 2017 Dev 4).
 Dymola 2019 is currently used for production of reference results for MSL v3.2.3.
