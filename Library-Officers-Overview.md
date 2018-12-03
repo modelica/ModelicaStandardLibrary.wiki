@@ -11,7 +11,7 @@ This is a collection of links for library officers as an contribution aid.
 
 ## Reference results
 
-Reference results for the Modelica and ModelicaTest are available:
+Reference results for Modelica and ModelicaTest are available:
 *  on MA server with SSH login: [Access info](https://svn.modelica.org/projects/RegressionTesting/AccessInfo/read-access/README.html)
 * on [SVN](https://svn.modelica.org/projects/RegressionTesting/ReferenceResults/MSL/trunk/) (only CSV, not MAT files) 
 
