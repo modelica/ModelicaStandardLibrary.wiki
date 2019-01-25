@@ -27,8 +27,15 @@ When creating a new release then these are the normal steps one should take. The
 6. Some test-only libraries should not be shipped with the release and need to be removed from the zip file:
 	- `ModelicaTest`
 	- `ModelicaTestOverdetermined.mo`
-7. For final releases also the HTML help needs to be created and added under `Modelica 3.2.3/Resources/help/`. 
-8. Go to the [Releases](../releases) page and edit the pushed tag and add the created zip file as an asset.
+7. For final releases also the HTML help needs to be created and added. For now we used OpenModelica for this and placed it under `Modelica 3.2.3/Resources/helpOM/`.
+8. In order that the `README.md` works also in the zipped up version links to file paths need to be updated. 
+   E.g.,  
+```diff
+- ![ModelicaLibraries](Modelica/Resources/Images/UsersGuide/ModelicaLibraries.png)
++ ![ModelicaLibraries](Modelica 3.2.3/Resources/Images/UsersGuide/ModelicaLibraries.png)
+```
+
+9. Go to the [Releases](../releases) page and edit the pushed tag and add the created zip file as an asset.
 
 ## Automated generation
 All the steps above can be automated using scripts provided in https://github.com/modelica-tools/msl-release.
