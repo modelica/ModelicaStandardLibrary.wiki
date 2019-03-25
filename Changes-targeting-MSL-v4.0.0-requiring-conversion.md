@@ -11,4 +11,7 @@ First, make yourself familiar with the conversion scripts. The [description](htt
 1. Rename the actual class/component/modifier name.
 2. In the MSL, adapt all references of that class/component/modifier name.
 3. Add you conversion to the conversion script [ConvertModelica_from_3.2.3_to_4.0.0.mos](https://github.com/modelica/ModelicaStandardLibrary/blob/master/Modelica/Resources/Scripts/Conversion/ConvertModelica_from_3.2.3_to_4.0.0.mos).
-4. Add a unit test model to [ModelicaTestConversion4.mo](https://github.com/modelica/ModelicaStandardLibrary/blob/master/ModelicaTestConversion4.mo) relying on the old class/component/modifier name of MSL v3.x.y.
+4. Add a simply unit test model to [ModelicaTestConversion4.mo](https://github.com/modelica/ModelicaStandardLibrary/blob/master/ModelicaTestConversion4.mo) relying on the old class/component/modifier name of MSL v3.x.y. Take a look at the existing unit test models _ModelicaTestConversion4.Fluid.Dissipation.Issue2780_ or _ModelicaTestConversion4.Mechanics.MultiBody.Issue2425_ for how unit test models should be designed. The unit test model does not need to be physically meaningful, since the only purpose is the test of automatic conversion.
+5. Load MSL v4.0.0 in your Modelica tool, provided it supports conversion.
+6. Load ModelicaTestConversion4 in your Modelica tool and run the conversion.
+7. Prove that the conversion was succesful by running a model-check, initialization or simulation.
