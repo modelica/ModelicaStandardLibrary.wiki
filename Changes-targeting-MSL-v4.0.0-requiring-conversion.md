@@ -6,11 +6,12 @@ MSL v4.0.0 enables renaming, moving (and removing) of existing classes and compo
 
 First, make yourself familiar with the conversion scripts. The [description](https://github.com/modelica/ModelicaStandardLibrary/blob/master/Modelica/Resources/Scripts/Conversion/Description.txt), that comes with the MSL explains the four main conversion functions `convertClass`, `convertClass`, `convertModifiers` and `convertElement`.
 
+Secondly, have a look at the changes of [#2850](https://github.com/modelica/ModelicaStandardLibrary/pull/2850/files), that serve as an example.
+
 ## Renaming a class/component/modifier name
 
 1. Rename the actual class/component/modifier name.
 2. In the MSL, adapt all references of that class/component/modifier name.
-
 
 ## Moving a class
 
@@ -30,3 +31,4 @@ Take a look at the existing unit test models _ModelicaTestConversion4.Fluid.Diss
 5. Load MSL v4.0.0 in your Modelica tool, provided it supports conversion.
 6. Load ModelicaTestConversion4 in your Modelica tool and run the conversion. Do not save the converted package ModelicaTestConversion4, since we want to have the original version under test.
 7. Prove that the conversion was succesful by running a model-check, initialization or simulation.
+8. Commit and push your changes to a new branch and open the pull request as usual. (Note, there will be no CI task testing the automatic conversion).
