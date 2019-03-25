@@ -13,11 +13,6 @@ Secondly, have a look at the changes of [#2850](https://github.com/modelica/Mode
 1. Rename the actual class/component name.
 2. In the MSL, adapt all references of that class/component/modifier name.
 
-## Changing the value
-
-1. Rename the actual class/component name.
-2. In the MSL, adapt all references of that class/component name.
-
 ## Moving a class
 
 1. Cut the Modelica text of the actual class and move it to the desired new location.
