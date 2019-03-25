@@ -17,6 +17,10 @@ First, make yourself familiar with the conversion scripts. The [description](htt
 1. Cut the Modelica text of the actual class and move it to the desired new location.
 2. In the MSL, adapt all references of that class name.
 
+## Removing a class
+
+1. Cut the Modelica text of the obsolete class and move it to the new location in [ObsoleteModelica4.mo](https://github.com/modelica/ModelicaStandardLibrary/blob/master/ObsoleteModelica4.mo). (Note, have a look at [ObsoleteModelica3.mo](https://github.com/modelica/ModelicaStandardLibrary/blob/master/ObsoleteModelica3.mo) if ObsoleteModelica4.mo was not yet created.).
+2. In the MSL, adapt all references of that obsolete class name.
 
 ## Testing
 
