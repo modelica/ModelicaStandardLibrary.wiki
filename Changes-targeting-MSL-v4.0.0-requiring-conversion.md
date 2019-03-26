@@ -8,6 +8,8 @@ First, make yourself familiar with the conversion scripts. The [description](htt
 
 Secondly, have a look at the changes of [#2850](https://github.com/modelica/ModelicaStandardLibrary/pull/2850/files), that serve as an example.
 
+Consider also the [contributing workflow](https://github.com/modelica/ModelicaStandardLibrary/blob/master/CONTRIBUTING.md).
+
 ## Renaming a class/component name
 
 1. Rename the actual class/component name.
