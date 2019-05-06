@@ -14,3 +14,7 @@
   - Apply the abbreviation `msl` to your local fork:
      `git remote add msl https://github.com/<user>/ModelicaStandardLibrary.git` 
     then push using the abbreviation `git push -u msl`
+
+# Code snippet
+
+- Create a [permanent link](https://help.github.com/en/articles/creating-a-permanent-link-to-a-code-snippet) to a code snippet
