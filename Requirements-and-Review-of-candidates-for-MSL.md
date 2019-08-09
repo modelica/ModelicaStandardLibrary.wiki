@@ -6,6 +6,6 @@ This is a list of requirements that need to be in place before a new sub-library
 - Inclusion of a User's Guide and / or Documentation package
 - CLA has to be signed by all the contributors of the to be included library
 - The future maintenance needs to be clarified which also leads to
-- Assignment of at least two library officers that take on maintenance ship
+- Assignment of at least two library officers that take on the maintenance
 
 See [#1489](https://github.com/modelica/ModelicaStandardLibrary/issues/1489) for the previous discussion.
