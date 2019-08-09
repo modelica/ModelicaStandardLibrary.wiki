@@ -1,4 +1,4 @@
-This is a list of requirements that need to be in place before a new sup-library can be evaluated for inclusion into the MSL:
+This is a list of requirements that need to be in place before a new sub-library can be evaluated for inclusion into the MSL:
 
 - Conformance to some (to be specified) style guideline. This could include some simple, but useful guidelines like a specification for class / instance name capitalization, proper use of commenting, etc.
 - At least one simulatable model to test each component. Example models, as per the Modelica Test and Compliance Test Suite, should include experiments annotations.
