@@ -18,3 +18,7 @@
 # Code snippet
 
 - Create a [permanent link](https://help.github.com/en/articles/creating-a-permanent-link-to-a-code-snippet) to a code snippet
+
+# Pull requests
+
+- [Commenting on a pull request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/commenting-on-a-pull-request)
