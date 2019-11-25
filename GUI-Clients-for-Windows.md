@@ -20,3 +20,4 @@ There are several **Graphical User Interfaces** for git available under Windows,
    to run natively on Windows, Mac and Linux desktop systems. Enjoy the same luxurious experience across all 
    three! It comes with a [multitude of tutorials](https://blog.axosoft.com/learning-git-with-gui/) and how to 
    use it. It is tightly integrated with the most common Git hosters (GitHub, GitHub Enterprise, GitLab, BitBucket) and allows you create and manage things like pull-requests, git-lfs, and submodules from within GitKraken.
+5. [Gitahead](https://gitahead.github.io/gitahead.com/) is a graphical Git client for Windows, Linux and macOS. It features a fast native interface designed to help you understand and manage your source code history. GitAhead was designed by [SciTools™](https://scitools.com/), the makers of [Understand™](https://scitools.com/features/). It has all of the features you expect from a commercial quality client, now completely free and open source. 
