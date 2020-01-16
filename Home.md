@@ -2,16 +2,14 @@
 
 This Wiki collects information how to further develop and maintain this repository (the Modelica Standard Library):
 
-* Source code management
-  * [GUI clients for git on Windows](GUI-Clients-for-Windows)
-  * [Repository authentication on Windows](Authentication-on-Windows)
-  * [Git/github issues from svn perspective](Git-issues-from-svn-perspective)
-  * [References, how-tos and tutorials to git](References,-how-tos-and-tutorials-to-git)
-
-* [Library Officers Overview](Library-Officers-Overview)
-
 * Development
   * [MSL sub-library proposals](Requirements-and-Review-of-candidates-for-MSL)
+  * [Library Officers Overview](Library-Officers-Overview)
+  * Source code management
+    * [GUI clients for git on Windows](GUI-Clients-for-Windows)
+    * [Repository authentication on Windows](Authentication-on-Windows)
+    * [Git/github issues from svn perspective](Git-issues-from-svn-perspective)
+    * [References, how-tos and tutorials to git](References,-how-tos-and-tutorials-to-git)
 
 * Releases
   * [Release workflow](Generating-a-new-MSL-release)
