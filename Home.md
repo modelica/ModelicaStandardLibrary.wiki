@@ -11,7 +11,7 @@ This Wiki collects information how to further develop and maintain this reposito
 * [Library Officers Overview](Library-Officers-Overview)
 
 * Development
- * [MSL sub-library proposals](Requirements-and-Review-of-candidates-for-MSL)
+  * [MSL sub-library proposals](Requirements-and-Review-of-candidates-for-MSL)
 
 * Releases
   * [Release workflow](Generating-a-new-MSL-release)
