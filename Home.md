@@ -3,8 +3,8 @@
 This Wiki collects information how to further develop and maintain this repository (the Modelica Standard Library):
 
 * Development
+  * **[Library Officers Overview](Library-Officers-Overview)**
   * [MSL sub-library proposals](Requirements-and-Review-of-candidates-for-MSL)
-  * [Library Officers Overview](Library-Officers-Overview)
   * Source code management
     * [GUI clients for git on Windows](GUI-Clients-for-Windows)
     * [Repository authentication on Windows](Authentication-on-Windows)
