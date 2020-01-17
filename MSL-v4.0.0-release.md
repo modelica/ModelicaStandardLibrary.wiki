@@ -10,6 +10,7 @@ Here's the proposed schedule for MSL v4.0.0
 
 The idea is, that we'll also deliver a MSL v3.2.3+build.4 at the same time (with a similar schedule) consisting of all the back-ported bug-fixes from master branch.
 
-- Burndow Chart: http://radekstepan.com/burnchart/#!/modelica/ModelicaStandardLibrary/4
-- Open Pull Requests: https://tinyurl.com/openpulls4
-- Open Features: https://tinyurl.com/openfeatures4
+- [Burndown chart](http://radekstepan.com/burnchart/#!/modelica/ModelicaStandardLibrary/4)
+- Open pull requests: https://tinyurl.com/openpulls4
+- Open issues: https://tinyurl.com/openissues4
+  - Especially, open features: https://tinyurl.com/openfeatures4
