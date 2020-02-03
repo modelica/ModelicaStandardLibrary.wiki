@@ -2,7 +2,8 @@
 
 Here's the proposed schedule for MSL v4.0.0
 
-- [ ] 2020-01-29: feature freeze followed by release of MSL v4.0.0-alpha.1
+- [x] 2020-01-29: feature freeze
+- [x] 2020-02-03: release of MSL v4.0.0-alpha.1
 - [ ] 2020-02-12: release of MSL v4.0.0-beta.1, start regression testing
 - [ ] 2020-03-04: release of MSL v4.0.0-rc.1, rerun regression testing, if necessary
 - [ ] 2020-03-18: start of voting
