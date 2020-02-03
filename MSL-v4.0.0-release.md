@@ -15,3 +15,4 @@ The idea is, that we'll also deliver a MSL v3.2.3+build.4 at the same time (with
 - Open pull requests: https://tinyurl.com/openpulls4
 - Open issues: https://tinyurl.com/openissues4
   - Especially, open features: https://tinyurl.com/openfeatures4
+  - Especially, regressions: https://tinyurl.com/regressions4
