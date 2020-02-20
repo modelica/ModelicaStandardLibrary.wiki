@@ -1,5 +1,5 @@
 # Schedule
-<iframe allowfullscreen src='https://timelines.gitkraken.com/timeline/1766ae2e2c4c49b895b74e71762efa79?showMinimap=true' style='width:100%;height:100%;border:none;' />
+
 Here's the proposed schedule for MSL v4.0.0
 
 - [x] 2020-01-29: feature freeze
