@@ -1,5 +1,7 @@
 # Documentation
 
+MSL regression testing started in 2014. See [MSL#1392](https://github.com/modelica/ModelicaStandardLibrary/issues/1392) and [MSLRegressionTesting.pdf](https://svn.modelica.org/projects/ModelicaDesign/trunk/MeetingMinutesMaterial/min82_2014_Lund/Slides-and-Documents/MSLRegressionTesting.pdf) for the documentation.
+
 # Steps
 
 Regression testing consists of various steps to be performed as automated as possible.
@@ -91,7 +93,10 @@ For example, in Total Commander:
 
 7. Repository creation
 
-Create a new git repository (e.g., "MSL400RC1FAILED") at GitHub clone this empty repository to C:\compare\MSL400RC1FAILED, for example.
+In case we want to share the comaprison reports, we can use a GitHub repository to store the website.
+
+* Create a new git repository (e.g., "MSL400RC1FAILED") at GitHub
+* Clone this empty repository to C:\compare\MSL400RC1FAILED, for example.
 
 8. Repeat the comparison without "bitmap" option, but with the "failedonly" option
 
@@ -99,13 +104,19 @@ Create a new git repository (e.g., "MSL400RC1FAILED") at GitHub clone this empty
 Compare.exe --mode csvTreeCompare --override --tolerance 2e-3 --delimiter "," --verbosity 2 C:\compare\Failed ..\MAP-LIB_ReferenceResults\ --logfile log.txt --failedonly --comparisonflag --reportdir c:\compare\MSL400RC1FAILED\
 ```
 
-9. Upload
+9. Upload the comparison report
 
 * Add all CSS, HTML and JS files to the repository, commit and push.
 * In the seetings page of the GitHub repository, setup GitHub Pages to create a static website from the master branch
 
 ![grafik](https://user-images.githubusercontent.com/14896695/75615006-f3868200-5b3e-11ea-8669-f42c1f92a846.png)
 
+* Create a new issue at GitHub pointing to the HTML website of teh comparison report
+
 10. Repeat for ModelicaTest
 
 Repeat steps 4 to 9 for ModelicaTest.
+
+11. Upload the simulation lof files and simulation data
+
+TODO: Upload to a new branch of https://github.com/modelica/MAP-LIB_ReferenceResults
