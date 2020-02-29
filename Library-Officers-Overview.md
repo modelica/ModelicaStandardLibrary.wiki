@@ -1,6 +1,4 @@
-# Library Officers Overview
-
-## Contribution
+# Contribution
 
 This is a collection of links for library officers as a contribution aid.
 
