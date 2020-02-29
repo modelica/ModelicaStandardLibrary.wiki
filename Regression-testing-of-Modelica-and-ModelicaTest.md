@@ -78,7 +78,7 @@ Compare.exe --mode csvTreeCompare --override --bitmap --tolerance 2e-3 --delimit
 
 6. Identify the failed models
 
-The workflow is to repeat the comparison run without the "bitmap" option only for the failed models. We need to copy all directories containing the file "compare_failed.log" to a separate location, while maintaining the directory structure. If you prefer, you can create a script for this job, or use a file manager as [Total Commander](https://www.ghisler.com/) with particular plugins.
+The workflow is to repeat the comparison run without the "bitmap" option only for the failed models. We need to copy all directories containing a file "compare_failed.log" to a separate location, while maintaining the directory structure. If you prefer, you can create a script for this job, or use a file manager as [Total Commander](https://www.ghisler.com/) with particular plugins.
 
 For example, in Total Commander:
 * Delete C:\compare\Failed
