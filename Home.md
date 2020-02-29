@@ -13,6 +13,7 @@ This Wiki collects information how to further develop and maintain this reposito
     * [References, how-tos and tutorials to git](References,-how-tos-and-tutorials-to-git)
 
 ## Releases
+  * [Release checks](https://github.com/modelica-tools/msl-release/blob/master/ReleaseChecks.mo)
   * [Release workflow](Generating-a-new-MSL-release)
   * [Reference results](Reference-results)
   * [Conversion scripts for MSL v4.0.0](Changes-targeting-MSL-v4.0.0-requiring-conversion)
