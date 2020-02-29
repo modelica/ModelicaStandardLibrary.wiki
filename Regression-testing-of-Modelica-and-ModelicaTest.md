@@ -56,7 +56,7 @@ ReleaseChecks.simulateExecutables(libraries={"Modelica", "ModelicaTest"}, increm
 
 4. Search the two output directories for files "check_failed.log", "translate_failed.log" and "simulate_failed.log" and create new GitHub issues.
 
-## Run the test
+## Run the comparison test
 
 1. Download the reference result files to be used as the base-line. It is assumed that this directory is in parallel to the MSL root directory.
 
