@@ -2,7 +2,8 @@
 
 This Wiki collects information how to further develop and maintain this repository (the Modelica Standard Library):
 
-* Development
+## Development
+
   * **[Library Officers Overview](Library-Officers-Overview)**
   * [MSL sub-library proposals](Requirements-and-Review-of-candidates-for-MSL)
   * Source code management
@@ -11,7 +12,7 @@ This Wiki collects information how to further develop and maintain this reposito
     * [Git/github issues from svn perspective](Git-issues-from-svn-perspective)
     * [References, how-tos and tutorials to git](References,-how-tos-and-tutorials-to-git)
 
-* Releases
+## Releases
   * [Release workflow](Generating-a-new-MSL-release)
   * [Conversion scripts for MSL v4.0.0](Changes-targeting-MSL-v4.0.0-requiring-conversion)
   * [MSL v4.0.0 release schedule](MSL-v4.0.0-release)
