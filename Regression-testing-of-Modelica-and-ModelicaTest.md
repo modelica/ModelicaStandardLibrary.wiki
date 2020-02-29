@@ -41,6 +41,8 @@ git rev-parse --short HEAD
 ReleaseChecks.simulateExecutables(libraries={"Modelica", "ModelicaTest"}, incrementalRun=false, tolerance=1e-6, gitURL="https://github.com/modelica/ModelicaStandardLibrary.git", gitRevision="add from above", description="Reg test MSL v4.0.0-rc.1")
 ```
 
+Check the options of `ReleaseChecks.simulateExecutables`. For example, if you want to keep the simulation MAT files containing the trajectories of all variables, you can set the option `keepResultFile`. Or, you probably want to set the compiler to differ from the default value.
+
 The simulation results will be written to the output directories "modelica://Modelica/Resources/Reference/Modelica" and "modelica://ModelicaTest/Resources/Reference/ModelicaTest", respectively. In case these directories already contain simulation log files or simulation result files from previous runs, they will be deleted first.
 
 3. Repeat the simulation for all failed models with an increased tolerance
@@ -54,28 +56,56 @@ ReleaseChecks.simulateExecutables(libraries={"Modelica", "ModelicaTest"}, increm
 
 ## Run the test
 
+1. Download the reference result files to be used as the base-line. It is assumed that this directory is in parallel to the MSL root directory.
 
-# Download CSV files
+See the [Reference results](Reference-results) page how to obtain the reference results.
+
+2. Get the CSV Compare tool
+
+Download or build Compare.exe from the [csv-compare](https://github.com/modelica-tools/csv-compare) repository. It is recommended to use/build the latest version, supporting the "--failedonly" option.
+
+3. Copy Compare.exe to the MSL root directory
+
+4. In the MSL root directory, delete the file "log.txt" in case it already exists from a previous run
+
+5. Run the comparison with the "bitmap" option
+
 ```
-wget -r --level=0 -np -nH --cut-dirs=3 -A csv http://www.ltx.de/download/MA/Compare_MSL_v3.2.3-rc.2/2018-12-15_230315_Modelica_v3.2.3-rc.2_2019
+Compare.exe --mode csvTreeCompare --override --bitmap --tolerance 2e-3 --delimiter "," --verbosity 2 .\Modelica\Resources\Reference\ ..\MAP-LIB_ReferenceResults\ --logfile logall.txt --comparisonflag --reportdir C:\temp\MSL400\
 ```
 
-# Run the comparison with bitmaps
+6. Identify the failed models
+
+The workflow is to repeat the comparison run without the "bitmap" option only for the failed models. We need to copy all directories containing the file "compare_failed.log" to a separate location, while maintaining the directory structure. If you prefer, you can create a script for this job, or use a file manager as [Total Commander](https://www.ghisler.com/) with particular plugins.
+
+For example, in Total Commander:
+* Delete C:\compare\Failed
+* Find all directories (ALT+F7) containing a file "compare_failed.log" using the content plugin [FileInDir](http://totalcmd.net/plugring/fileindir64.html)
+
+![grafik](https://user-images.githubusercontent.com/14896695/75614887-7eff1380-5b3d-11ea-9f0c-9272e8de5c87.png)
+
+* Feed the search result to listbox (ALT+L)
+* Select the found directories (CTRL+A) and copy the directory structure to C:\compare\Failed\ using the packer plugin [TreeCopyPlus](https://totalcmd.net/plugring/TreeCopyPlus.html) (ALT+F5)
+
+![grafik](https://user-images.githubusercontent.com/14896695/75614911-b66dc000-5b3d-11ea-9389-69bc83351daa.png)
+
+7. Repository creation
+
+Create a new git repository (e.g., "MSL400RC1FAILED") at GitHub clone this empty repository to C:\compare\MSL400RC1FAILED, for example.
+
+8. Repeat the comparison without "bitmap" option, but with the "failedonly" option
+
 ```
-d:\ITI-Projekte-NoBak\csv-compare\Modelica_ResultCompare\bin\x64\Release\Compare.exe --mode csvTreeCompare --override --bitmap --tolerance 2e-3 --delimiter "," --verbosity 2 e:\compare\2018-12-15_230315_Modelica_v3.2.3-rc.2_2019\ t:\Referencemodels\Libraries\ModelicaStandardLibrary\ReferenceResults\v3.2.2+build.0-beta.3\ --logfile log.txt --comparisonflag --reportdir e:\compare\MSL323ALL\
+Compare.exe --mode csvTreeCompare --override --tolerance 2e-3 --delimiter "," --verbosity 2 C:\compare\Failed ..\MAP-LIB_ReferenceResults\ --logfile log.txt --failedonly --comparisonflag --reportdir c:\compare\MSL400RC1FAILED\
 ```
 
-# Check the failed ones
-In [TC](https://www.ghisler.com/):
-* find all directories containing a file compare_failed.log using content plugin [FileInDir](http://totalcmd.net/plugring/fileindir64.html) (Load saved search settings "Failed CSV comparisons")
-* put search result to listbox
-* select directories and copy directory structure to e:\compare\Failed\ using packer plugin [TreeCopyPlus](https://totalcmd.net/plugring/TreeCopyPlus.html)
+9. Upload
 
-# Run the comparison without bitmaps
-```
-d:\ITI-Projekte-NoBak\csv-compare\Modelica_ResultCompare\bin\x64\Release\Compare.exe --mode csvTreeCompare --override --tolerance 2e-3 --delimiter "," --verbosity 2 e:\compare\Failed\ t:\Referencemodels\Libraries\ModelicaStandardLibrary\ReferenceResults\v3.2.2+build.0-beta.3\ --logfile log.txt --comparisonflag --reportdir e:\compare\MSL323FAILED\
-```
-# Upload
-* Create git repo and push e:\compare\MSL323FAILED\
+* Add all CSS, HTML and JS files to the repository, commit and push.
+* In the seetings page of the GitHub repository, setup GitHub Pages to create a static website from the master branch
 
-# Same for ModelicaTest
+![grafik](https://user-images.githubusercontent.com/14896695/75615006-f3868200-5b3e-11ea-8669-f42c1f92a846.png)
+
+10. Repeat for ModelicaTest
+
+Repeat steps 4 to 9 for ModelicaTest.
