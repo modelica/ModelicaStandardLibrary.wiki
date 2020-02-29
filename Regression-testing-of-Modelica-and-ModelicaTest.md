@@ -107,7 +107,7 @@ Compare.exe --mode csvTreeCompare --override --tolerance 2e-3 --delimiter "," --
 9. Upload the comparison report
 
 * Add all CSS, HTML and JS files to the repository, commit and push.
-* In the seetings page of the GitHub repository, setup GitHub Pages to create a static website from the master branch
+* In the settings page of the GitHub repository, setup GitHub Pages to create a static website from the master branch
 
 ![grafik](https://user-images.githubusercontent.com/14896695/75615006-f3868200-5b3e-11ea-8669-f42c1f92a846.png)
 
