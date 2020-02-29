@@ -1,6 +1,6 @@
 # Reference results for MSL v3.2.3
 
-Reference results for Modelica and ModelicaTest are available from the v3.2.3 branch of the private repository https://github.com/modelica/MAP-LIB_ReferenceResults. They have been generated with Dymola 2019 and MSL v3.2.3-rc.2.
+Reference results for Modelica and ModelicaTest are available from the v3.2.3 branch of the private repository [MAP-LIB_ReferenceResults](https://github.com/modelica/MAP-LIB_ReferenceResults). They have been generated with Dymola 2019 and MSL v3.2.3-rc.2.
 
 If you do not require the MAT files containing all simulation variables or in order to save bandwith and disk storage, you can set `GIT_LFS_SKIP_SMUDGE` when cloning to skip the files from Git LFS, e.g.,
 
