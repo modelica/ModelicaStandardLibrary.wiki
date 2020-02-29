@@ -1,3 +1,12 @@
+#### Note
+_In the development of the MSL we don't actually rely on any code-locking. This is simply not necessary. Same goes for binary files as we don't handle huge binary files as part of the MSL. So please keep this in mind when reading the information below.<br>_
+_(Dietmar Winkler, 2020-02-29)_
+
+
+***
+
+
+
 When changing from svn to git/github there are some important features of svn that are no longer (directly) available in git/github. Find below such a list and also suggestions how to fix the issues:
 
 1. **Files cannot be locked in git/github** (-> use git-lfs)  
