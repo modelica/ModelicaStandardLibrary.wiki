@@ -24,7 +24,7 @@ git clone https://github.com/modelica-tools/msl-release
 ReleaseChecks.printExecutables(libraries={"Modelica", "ModelicaTest"})
 ```
 
-5. Check the created file "log_failed.txt" for all models that fail the pedantic translation and create a new gitHub issue.
+5. Check the created file "log_failed.txt" for all models that fail the pedantic translation and create a new GitHub issue.
 
 ## Simulate all example and test models
 
