@@ -111,7 +111,7 @@ Compare.exe --mode csvTreeCompare --override --tolerance 2e-3 --delimiter "," --
 
 ![grafik](https://user-images.githubusercontent.com/14896695/75615006-f3868200-5b3e-11ea-8669-f42c1f92a846.png)
 
-* Create a new issue at GitHub pointing to the HTML website of teh comparison report
+* Create a new issue at GitHub pointing to the HTML website of the comparison report
 
 10. Repeat for ModelicaTest
 
