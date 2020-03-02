@@ -16,3 +16,4 @@ The idea is, that we'll also deliver a MSL v3.2.3+build.4 at the same time (with
 - Open issues: https://tinyurl.com/openissues4
   - Especially, open features: https://tinyurl.com/openfeatures4
   - Especially, regressions: https://tinyurl.com/regressions4
+- Results of applying the conversion scripts to ModelicaConversionTest4.mo (large diff): https://tinyurl.com/rfts9lt
