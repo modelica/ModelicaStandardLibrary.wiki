@@ -95,7 +95,7 @@ For example, in Total Commander:
 
 7. Repository creation
 
-In case we want to share the comaprison reports, we can use a GitHub repository to store the website.
+In case we want to share the comparison reports, we can use a GitHub repository to store the website.
 
 * Create a new git repository (e.g., "MSL400RC1FAILED") at GitHub
 * Clone this empty repository to C:\compare\MSL400RC1FAILED, for example.
