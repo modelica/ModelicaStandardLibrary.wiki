@@ -1,6 +1,6 @@
 # Reference results for MSL v4.0.0 (not yet available)
 
-Reference results for Modelica and ModelicaTest will be available from the v4.0.0 branch of the private repository [MAP-LIB_ReferenceResults](https://github.com/modelica/MAP-LIB_ReferenceResults). They will be generated with Dymola 2020 and MSL v4.0.0-rc.1.
+Reference results for Modelica and ModelicaTest will be available from the v4.0.0 branch of the private repository [MAP-LIB_ReferenceResults](https://github.com/modelica/MAP-LIB_ReferenceResults). They will be generated with Dymola 2020 and MSL v4.0.0-beta.2.
 
 # Reference results for MSL v3.2.3
 
