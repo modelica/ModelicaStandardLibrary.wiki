@@ -6,27 +6,29 @@ MSL regression testing started in 2014. See [MSL#1392](https://github.com/modeli
 
 Regression testing consists of various steps to be performed as automated as possible.
 
-## Run the pedantic check
+## Run the pedantic check in Dymola
 
 1. Load libraries Modelica and ModelicaTest in Dymola and verify that you also loaded the Dymola-specific [ModelicaServices](https://github.com/beutlich/ModelicaStandardLibrary/blob/add-Dymola-specific-ModelicaServices/ModelicaServices/package.mo)
 
-2. Clone the [Release checks](https://github.com/modelica-tools/msl-release) repository
+2. Remove Modelica/Resources/C-Sources/ModelicaInternal.c from the MSL sources in case of testing with Dymola version < 2021
+
+3. Clone the [Release checks](https://github.com/modelica-tools/msl-release) repository
 
 ```
 git clone https://github.com/modelica-tools/msl-release
 ```
 
-3. Open ReleaseChecks.mo in Dymola
+4. Open ReleaseChecks.mo in Dymola
 
-4. Run the pedantic check on Modelica and ModelicaTest
+5. Run the pedantic check on Modelica and ModelicaTest
 
 ```
 ReleaseChecks.printExecutables(libraries={"Modelica", "ModelicaTest"})
 ```
 
-5. Check the created file "log_failed.txt" for all models that fail the pedantic translation and create a new GitHub issue.
+6. Check the created file "log_failed.txt" for all models that fail the pedantic translation and create a new GitHub issue.
 
-## Simulate all example and test models
+## Simulate all example and test models with Dymola
 
 1. Open a git bash and run
 
