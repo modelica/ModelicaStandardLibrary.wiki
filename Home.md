@@ -14,6 +14,7 @@ This Wiki collects information how to further develop and maintain this reposito
 
 ## Releases overview
 
+  * [Recommended release schedule](https://github.com/modelica/MAP-LIB_ProjectRules/blob/master/MAP-LIB_ProjectRules.md#annex-7-recommended-release-schedule)
   * [Release checks](https://github.com/modelica-tools/msl-release/blob/master/ReleaseChecks.mo)
   * [Release workflow](Generating-a-new-MSL-release)
   * [Reference results](Reference-results)
