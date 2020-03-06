@@ -119,6 +119,6 @@ Compare.exe --mode csvTreeCompare --override --tolerance 2e-3 --delimiter "," --
 
 Repeat steps 4 to 9 for ModelicaTest.
 
-11. Upload the simulation lof files and simulation data
+11. Upload the simulation log files and simulation data
 
 TODO: Upload to a new branch of https://github.com/modelica/MAP-LIB_ReferenceResults
