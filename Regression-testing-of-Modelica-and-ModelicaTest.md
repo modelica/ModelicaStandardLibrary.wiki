@@ -39,7 +39,7 @@ git rev-parse --short HEAD
 
 to determine the Git revision and Git URL of the repository under test.
 
-2. Set up date utility
+2. Set up the date utility tool
 
 Extract getdatetime.exe from [getdatetime.zip](https://github.com/modelica/ModelicaStandardLibrary/files/4302056/getdatetime.zip) to the working directory
 
@@ -68,21 +68,20 @@ ReleaseChecks.simulateExecutables(libraries={"Modelica", "ModelicaTest"}, increm
 
 See the [Reference results](Reference-results) page how to obtain the reference results.
 
-2. Get the CSV Compare tool
+2. Set up the CSV Compare tool
 
-Download or build Compare.exe from the [csv-compare](https://github.com/modelica-tools/csv-compare) repository. It is recommended to use/build the latest version, supporting the "--failedonly" option.
+Extract Compare.exe from [Compare.zip](https://github.com/modelica/ModelicaStandardLibrary/files/4302064/Compare.zip)
+to the root directory of the MSL repository
 
-3. Copy Compare.exe to the MSL root directory
+3. In the MSL root directory, delete the file "log.txt" in case it already exists from a previous run
 
-4. In the MSL root directory, delete the file "log.txt" in case it already exists from a previous run
-
-5. Run the comparison with the "bitmap" option
+4. Run the comparison with the "bitmap" option
 
 ```
 Compare.exe --mode csvTreeCompare --override --bitmap --tolerance 2e-3 --delimiter "," --verbosity 2 .\Modelica\Resources\Reference\ ..\MAP-LIB_ReferenceResults\ --logfile logall.txt --comparisonflag --reportdir C:\temp\MSL400\
 ```
 
-6. Identify the failed models
+5. Identify the failed models
 
 The workflow is to repeat the comparison run without the "bitmap" option only for the failed models. We need to copy all directories containing a file "compare_failed.log" to a separate location, while maintaining the directory structure. If you prefer, you can create a script for this job, or use a file manager as [Total Commander](https://www.ghisler.com/) with particular plugins.
 
@@ -97,20 +96,20 @@ For example, in Total Commander:
 
 ![grafik](https://user-images.githubusercontent.com/14896695/75614911-b66dc000-5b3d-11ea-9389-69bc83351daa.png)
 
-7. Repository creation
+6. Repository creation
 
 In case we want to share the comparison reports, we can use a GitHub repository to store the website.
 
 * Create a new git repository (e.g., "MSL400RC1FAILED") at GitHub
 * Clone this empty repository to C:\compare\MSL400RC1FAILED, for example.
 
-8. Repeat the comparison without "bitmap" option, but with the "failedonly" option
+7. Repeat the comparison without "bitmap" option, but with the "failedonly" option
 
 ```
 Compare.exe --mode csvTreeCompare --override --tolerance 2e-3 --delimiter "," --verbosity 2 C:\compare\Failed ..\MAP-LIB_ReferenceResults\ --logfile log.txt --failedonly --comparisonflag --reportdir c:\compare\MSL400RC1FAILED\
 ```
 
-9. Upload the comparison report
+8. Upload the comparison report
 
 * Add all CSS, HTML and JS files to the repository, commit and push.
 * In the settings page of the GitHub repository, setup GitHub Pages to create a static website from the master branch
@@ -119,10 +118,10 @@ Compare.exe --mode csvTreeCompare --override --tolerance 2e-3 --delimiter "," --
 
 * Create a new issue at GitHub pointing to the HTML website of the comparison report
 
-10. Repeat for ModelicaTest
+9. Repeat for ModelicaTest
 
-Repeat steps 4 to 9 for ModelicaTest.
+Repeat steps 3 to 8 for ModelicaTest
 
-11. Upload the simulation log files and simulation data
+10. Upload the simulation log files and simulation data
 
 TODO: Upload to a new branch of https://github.com/modelica/MAP-LIB_ReferenceResults
