@@ -37,13 +37,13 @@ git config --get remote.origin.url
 git rev-parse --short HEAD
 ```
 
-   to determine the Git revision and Git URL of the repository under test.
+to determine the Git revision and Git URL of the repository under test.
 
 2. Set up date utility
 
 Extract getdatetime.exe from [getdatetime.zip](https://github.com/modelica/ModelicaStandardLibrary/files/4302056/getdatetime.zip) to the working directory
 
-2. Simulate all example and test models with a tolerance of 1e-6
+3. Simulate all example and test models with a tolerance of 1e-6
 
 ```
 ReleaseChecks.simulateExecutables(libraries={"Modelica", "ModelicaTest"}, incrementalRun=false, tolerance=1e-6, gitURL="https://github.com/modelica/ModelicaStandardLibrary.git", gitRevision="add from above", description="Reg test MSL v4.0.0-rc.1")
@@ -53,14 +53,14 @@ Check the options of `ReleaseChecks.simulateExecutables`. For example, if you wa
 
 The simulation results will be written to the output directories "modelica://Modelica/Resources/Reference/Modelica" and "modelica://ModelicaTest/Resources/Reference/ModelicaTest", respectively. In case these directories already contain simulation log files or simulation result files from previous runs, they will be deleted first.
 
-3. Repeat the simulation for all failed models with an increased tolerance
+4. Repeat the simulation for all failed models with an increased tolerance
 
 ```
 ReleaseChecks.simulateExecutables(libraries={"Modelica", "ModelicaTest"}, incrementalRun=true, tolerance=1e-5, gitURL="https://github.com/modelica/ModelicaStandardLibrary.git", gitRevision="add from above", description="Reg test MSL v4.0.0-rc.1")
 ReleaseChecks.simulateExecutables(libraries={"Modelica", "ModelicaTest"}, incrementalRun=true, tolerance=1e-4, gitURL="https://github.com/modelica/ModelicaStandardLibrary.git", gitRevision="add from above", description="Reg test MSL v4.0.0-rc.1")
 ```
 
-4. Search the two output directories for files "check_failed.log", "translate_failed.log" and "simulate_failed.log" and create new GitHub issues.
+5. Search the two output directories for files "check_failed.log", "translate_failed.log" and "simulate_failed.log" and create new GitHub issues.
 
 ## Run the comparison test
 
