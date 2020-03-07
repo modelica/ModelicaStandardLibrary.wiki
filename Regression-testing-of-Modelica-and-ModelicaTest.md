@@ -39,6 +39,10 @@ git rev-parse --short HEAD
 
    to determine the Git revision and Git URL of the repository under test.
 
+2. Set up date utility
+
+Extract getdatetime.exe from [getdatetime.zip](https://github.com/modelica/ModelicaStandardLibrary/files/4302056/getdatetime.zip) to the working directory
+
 2. Simulate all example and test models with a tolerance of 1e-6
 
 ```
