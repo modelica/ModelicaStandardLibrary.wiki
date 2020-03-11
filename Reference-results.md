@@ -1,6 +1,12 @@
-# Reference results for MSL v4.0.0 (available soon)
+# Reference results for MSL v4.0.0
 
-Reference results for Modelica and ModelicaTest will be available from the v4.0.0 branch of the private repository [MAP-LIB_ReferenceResults](https://github.com/modelica/MAP-LIB_ReferenceResults). They will be generated with Dymola 2020 and MSL v4.0.0-beta.2.
+Reference results for Modelica and ModelicaTest will are available from the v4.0.0-beta.2 branch of the private repository [MAP-LIB_ReferenceResults](https://github.com/modelica/MAP-LIB_ReferenceResults). They have been generated with Dymola 2020x and MSL v4.0.0-beta.2.
+
+If you do not require the MAT files containing all simulation variables or in order to save bandwith and disk storage, you can set `GIT_LFS_SKIP_SMUDGE` when cloning to skip the files from Git LFS, e.g.,
+
+```
+GIT_LFS_SKIP_SMUDGE=1 git clone --branch v4.0.0-beta.2 --depth 1 https://github.com/modelica/MAP-LIB_ReferenceResults
+```
 
 # Reference results for MSL v3.2.3
 
