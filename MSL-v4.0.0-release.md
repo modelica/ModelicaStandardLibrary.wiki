@@ -6,8 +6,8 @@ Here's the proposed schedule for MSL v4.0.0
 - [x] 2020-02-03: release of MSL v4.0.0-alpha.1
 - [x] 2020-02-12: release of MSL v4.0.0-beta.1, start regression testing
 - [ ] ~~2020-03-04~~ (postponed): release of MSL v4.0.0-rc.1, voting announcement, rerun regression testing, if necessary
-- [ ] 2020-03-09: discussion together with MAP-Lang members if the conversion rules are either well-defined or jeopardize the release
-- [ ] 2020-03-11: release of MSL v4.0.0-beta.2, creation and upload of reference results
+- [x] 2020-03-09: discussion together with MAP-Lang members if the conversion rules are either well-defined or jeopardize the release
+- [x] 2020-03-11: release of MSL v4.0.0-beta.2, creation and upload of reference results
 - [ ] ~~2020-03-18~~ (postponed): start of voting
 - [ ] ~~2020-03-25~~ (postponed): final release and start of MA approval
 
