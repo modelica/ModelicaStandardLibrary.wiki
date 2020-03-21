@@ -43,7 +43,7 @@ to determine the Git revision and Git URL of the repository under test.
 
 Extract getdatetime.exe from [getdatetime.zip](https://github.com/modelica/ModelicaStandardLibrary/files/4302056/getdatetime.zip) to the working directory
 
-3. Simulate all example and test models with a tolerance of 1e-6
+3. Simulate all example and test models with a default tolerance of 1e-6
 
 ```
 ReleaseChecks.simulateExecutables(libraries={"Modelica", "ModelicaTest"}, incrementalRun=false, tolerance=1e-6, gitURL="https://github.com/modelica/ModelicaStandardLibrary.git", gitRevision="add from above", description="Reg test MSL v4.0.0-rc.1")
@@ -70,7 +70,7 @@ See the [Reference results](Reference-results) page how to obtain the reference 
 
 2. Set up the CSV Compare tool
 
-Extract Compare.exe from [Compare.zip](https://github.com/modelica/ModelicaStandardLibrary/files/4302064/Compare.zip)
+Extract Compare.exe from [Compare.zip](https://github.com/modelica/ModelicaStandardLibrary/files/4363147/Compare.zip)
 to the root directory of the MSL repository
 
 3. In the MSL root directory, delete the file "log.txt" in case it already exists from a previous run
