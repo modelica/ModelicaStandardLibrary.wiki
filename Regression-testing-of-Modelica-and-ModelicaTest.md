@@ -70,7 +70,7 @@ See the [Reference results](Reference-results) page how to obtain the reference 
 
 2. Set up the CSV Compare tool
 
-Extract Compare.exe from [Compare.zip](https://github.com/modelica/ModelicaStandardLibrary/files/4363147/Compare.zip)
+Extract Compare.exe from [csv-compare.windows-v2.0.3.x64.zip](https://github.com/modelica-tools/csv-compare/releases/download/v2.0.3/csv-compare.windows-v2.0.3.x64.zip)
 to the root directory of the MSL repository
 
 3. In the MSL root directory, delete the file "log.txt" in case it already exists from a previous run
