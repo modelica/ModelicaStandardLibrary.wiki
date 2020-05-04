@@ -18,7 +18,7 @@ When creating a new release then these are the normal steps one should take. The
 
 4. Double check the created zip file and if satisfied push the tag to upstream
 	```sh
-	$ git push --tags v4.0.0
+	$ git push origin v4.0.0
   	```
 5. The directories inside the zip archive need to be renamed:
 	- `Modelica` &rarr; `Modelica 4.0.0`
