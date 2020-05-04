@@ -8,8 +8,9 @@ Here's the proposed schedule for MSL v4.0.0
 - [ ] ~~2020-03-04~~ (postponed): release of MSL v4.0.0-rc.1, voting announcement, rerun regression testing, if necessary
 - [x] 2020-03-09: discussion together with MAP-Lang members if the conversion rules are either well-defined or jeopardize the release
 - [x] 2020-03-11: release of MSL v4.0.0-beta.2, creation and upload of reference results
-- [ ] ~~2020-03-18~~ (postponed): start of voting
-- [ ] ~~2020-03-25~~ (postponed): final release and start of MA approval
+- [ ] 2020-05-04: release of MSL v4.0.0-rc.1, voting announcement, rerun regression testing (with uploaded results available ASAP)
+- [ ] 2020-05-18: start of voting (among MAP-Lib members) to accept the MSL v4.0.0-rc.1 as new (major) MSL release
+- [ ] 2020-05-27: final release and MA approval during the MA Assembly meeting
 
 The idea is, that we'll also deliver a MSL v3.2.3+build.4 at the same time (with a similar schedule) consisting of all the back-ported bug-fixes from master branch.
 
