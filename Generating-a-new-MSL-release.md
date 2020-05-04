@@ -26,7 +26,7 @@ When creating a new release then these are the normal steps one should take. The
 	- `ModelicaReference` &rarr; `ModelicaReference 4.0.0`
 6. Some test-only libraries should not be shipped with the release and need to be removed from the zip file:
 	- `ModelicaTest`
-        - `ModelicaTestConversion4.mo` 
+	- `ModelicaTestConversion4.mo` 
 	- `ModelicaTestOverdetermined.mo`
 7. For final releases also the HTML help needs to be created and added. For now we used OpenModelica for this and placed it under `Modelica 4.0.0/Resources/helpOM/`.
 8. In order that the `README.md` works also in the zipped up version links to file paths need to be updated. 
