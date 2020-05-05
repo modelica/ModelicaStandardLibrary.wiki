@@ -63,9 +63,13 @@ ReleaseChecks.simulateExecutables(
 
 Check the options of `ReleaseChecks.simulateExecutables`. For example, if you want to keep the simulation MAT files containing the trajectories of all variables, you can set the option `keepResultFile`. Or, you probably want to set the compiler to differ from the default value.
 
-The simulation results will be written to the output directories "modelica://Modelica/Resources/Reference/Modelica" and "modelica://ModelicaTest/Resources/Reference/ModelicaTest", respectively. In case these directories already contain simulation log files or simulation result files from previous runs, they will be deleted first.
+The simulation results will be written to the output `directories` "modelica://Modelica/Resources/Reference/Modelica" and "modelica://ModelicaTest/Resources/Reference/ModelicaTest", respectively. In case these directories already contain simulation log files or simulation result files from previous runs, they will be deleted first.
 
-Modelica\Electrical\Analog\Examples\OpAmps\DifferentialAmplifier\
+Manual steps during and after the run:
+
+ - The simulation of ModelicaTest.Fluid.TestPipesAndValves.DynamicPipeClosingValve does not terminate and needs to be manually stopped during the run. See [#3415](https://github.com/modelica/ModelicaStandardLibrary/issues/3415) for the report.
+
+ - The simulation results of Modelica.Electrical.Analog.Examples.OpAmps.DifferentialAmplifier are invalid due to [#3518](https://github.com/modelica/ModelicaStandardLibrary/issues/3518). The log files need to be manually deleted after the run (to force another simulation by a repeated simulation run).
 
 4. Repeat the simulation for all failed models with an increased tolerance
 
