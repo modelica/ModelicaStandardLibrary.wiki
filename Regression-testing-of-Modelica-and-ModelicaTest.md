@@ -105,7 +105,7 @@ ReleaseChecks.simulateExecutables(
   description="Reg test MSL v4.0.0-rc.1")
 ```
 
-6. Delete the simulation log files of Modelica.Electrical.Analog.Examples.OpAmps.DifferentialAmplifier and repeat the simulation for with an explicit tolerance of 1e-8
+6. Delete the simulation log files of Modelica.Electrical.Analog.Examples.OpAmps.DifferentialAmplifier and repeat the simulation with an explicit tolerance of 1e-8
 
 ```
 ReleaseChecks.simulateExecutables(
