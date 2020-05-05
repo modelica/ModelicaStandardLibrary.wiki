@@ -35,6 +35,7 @@ ReleaseChecks.printExecutables(libraries={"Modelica", "ModelicaTest"})
 ```
 git config --get remote.origin.url
 git rev-parse --short HEAD
+git status --porcelain --untracked-files=no
 ```
 
 to determine the Git revision and Git URL of the repository under test.
@@ -46,12 +47,25 @@ Extract getdatetime.exe from [getdatetime.zip](https://github.com/modelica/Model
 3. Simulate all example and test models with a default tolerance of 1e-6
 
 ```
-ReleaseChecks.simulateExecutables(libraries={"Modelica", "ModelicaTest"}, incrementalRun=false, tolerance=1e-6, gitURL="https://github.com/modelica/ModelicaStandardLibrary.git", gitRevision="add from above", description="Reg test MSL v4.0.0-rc.1")
+ReleaseChecks.simulateExecutables(
+  libraries={"Modelica", "ModelicaTest"},
+  directories={"modelica://Modelica/Resources/Reference", "modelica://ModelicaTest/Resources/Reference"},
+  incrementalRun=false,
+  keepResultFile=false,
+  numberOfIntervals=5000,
+  tolerance=1e-6,
+  useTolerance=false,
+  gitURL="https://github.com/modelica/ModelicaStandardLibrary.git",
+  gitRevision="bd753330a",
+  gitStatus="D Modelica/Resources/C-Sources/ModelicaInternal.c, M ModelicaServices/package.mo",
+  description="Reg test MSL v4.0.0-rc.1")
 ```
 
 Check the options of `ReleaseChecks.simulateExecutables`. For example, if you want to keep the simulation MAT files containing the trajectories of all variables, you can set the option `keepResultFile`. Or, you probably want to set the compiler to differ from the default value.
 
 The simulation results will be written to the output directories "modelica://Modelica/Resources/Reference/Modelica" and "modelica://ModelicaTest/Resources/Reference/ModelicaTest", respectively. In case these directories already contain simulation log files or simulation result files from previous runs, they will be deleted first.
+
+Modelica\Electrical\Analog\Examples\OpAmps\DifferentialAmplifier\
 
 4. Repeat the simulation for all failed models with an increased tolerance
 
