@@ -88,7 +88,41 @@ ReleaseChecks.simulateExecutables(
   description="Reg test MSL v4.0.0-rc.1")
 ```
 
-5. Search the two output directories for files "check_failed.log", "translate_failed.log" and "simulate_failed.log" and create new GitHub issues.
+5. Repeat the simulation for all failed models with an explicit tolerance of 2e-5
+
+```
+ReleaseChecks.simulateExecutables(
+  libraries={"Modelica", "ModelicaTest"},
+  directories={"modelica://Modelica/Resources/Reference", "modelica://ModelicaTest/Resources/Reference"},
+  incrementalRun=true,
+  keepResultFile=false,
+  numberOfIntervals=5000,
+  tolerance=2e-5,
+  useTolerance=true,
+  gitURL="https://github.com/modelica/ModelicaStandardLibrary.git",
+  gitRevision="bd753330a",
+  gitStatus="D Modelica/Resources/C-Sources/ModelicaInternal.c, M ModelicaServices/package.mo",
+  description="Reg test MSL v4.0.0-rc.1")
+```
+
+6. Delete the simulation log files of Modelica.Electrical.Analog.Examples.OpAmps.DifferentialAmplifier and repeat the simulation for with an explicit tolerance of 1e-8
+
+```
+ReleaseChecks.simulateExecutables(
+  libraries={"Modelica", "ModelicaTest"},
+  directories={"modelica://Modelica/Resources/Reference", "modelica://ModelicaTest/Resources/Reference"},
+  incrementalRun=true,
+  keepResultFile=false,
+  numberOfIntervals=5000,
+  tolerance=1e-8,
+  useTolerance=true,
+  gitURL="https://github.com/modelica/ModelicaStandardLibrary.git",
+  gitRevision="bd753330a",
+  gitStatus="D Modelica/Resources/C-Sources/ModelicaInternal.c, M ModelicaServices/package.mo",
+  description="Reg test MSL v4.0.0-rc.1")
+```
+
+7. Search the two output directories for files "check_failed.log", "translate_failed.log" and "simulate_failed.log" and create new GitHub issues.
 
 ## Run the comparison test
 
