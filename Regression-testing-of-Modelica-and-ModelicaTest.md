@@ -8,7 +8,7 @@ Regression testing consists of various steps to be performed as automated as pos
 
 ## Run the pedantic check in Dymola
 
-1. Load libraries Modelica and ModelicaTest in Dymola and verify that you also loaded the Dymola-specific [ModelicaServices](https://github.com/beutlich/ModelicaStandardLibrary/blob/add-Dymola-specific-ModelicaServices/ModelicaServices/package.mo)
+1. Load libraries Modelica and ModelicaTest in Dymola and verify that you also loaded the Dymola-specific [ModelicaServices](https://tinyurl.com/MoServices4Dymola)
 
 2. Remove Modelica/Resources/C-Sources/ModelicaInternal.c from the MSL sources in case of testing with Dymola version < 2021
 
