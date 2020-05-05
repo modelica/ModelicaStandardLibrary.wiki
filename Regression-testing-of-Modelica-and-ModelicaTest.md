@@ -69,13 +69,23 @@ Manual steps during and after the run:
 
  - The simulation of ModelicaTest.Fluid.TestPipesAndValves.DynamicPipeClosingValve does not terminate and needs to be manually stopped during the run. See [#3415](https://github.com/modelica/ModelicaStandardLibrary/issues/3415) for the report.
 
- - The simulation results of Modelica.Electrical.Analog.Examples.OpAmps.DifferentialAmplifier are invalid due to [#3518](https://github.com/modelica/ModelicaStandardLibrary/issues/3518). The log files need to be manually deleted after the run (to force another simulation by a repeated simulation run).
+ - The simulation results of Modelica.Electrical.Analog.Examples.OpAmps.DifferentialAmplifier are invalid due to [#3518](https://github.com/modelica/ModelicaStandardLibrary/issues/3518). The simulation log files need to be manually deleted after the run (to force another simulation by a repeated simulation run).
 
-4. Repeat the simulation for all failed models with an increased tolerance
+4. Repeat the simulation for all failed models with an explicit tolerance of 1e-6
 
 ```
-ReleaseChecks.simulateExecutables(libraries={"Modelica", "ModelicaTest"}, incrementalRun=true, tolerance=1e-5, gitURL="https://github.com/modelica/ModelicaStandardLibrary.git", gitRevision="add from above", description="Reg test MSL v4.0.0-rc.1")
-ReleaseChecks.simulateExecutables(libraries={"Modelica", "ModelicaTest"}, incrementalRun=true, tolerance=1e-4, gitURL="https://github.com/modelica/ModelicaStandardLibrary.git", gitRevision="add from above", description="Reg test MSL v4.0.0-rc.1")
+ReleaseChecks.simulateExecutables(
+  libraries={"Modelica", "ModelicaTest"},
+  directories={"modelica://Modelica/Resources/Reference", "modelica://ModelicaTest/Resources/Reference"},
+  incrementalRun=true,
+  keepResultFile=false,
+  numberOfIntervals=5000,
+  tolerance=1e-6,
+  useTolerance=true,
+  gitURL="https://github.com/modelica/ModelicaStandardLibrary.git",
+  gitRevision="bd753330a",
+  gitStatus="D Modelica/Resources/C-Sources/ModelicaInternal.c, M ModelicaServices/package.mo",
+  description="Reg test MSL v4.0.0-rc.1")
 ```
 
 5. Search the two output directories for files "check_failed.log", "translate_failed.log" and "simulate_failed.log" and create new GitHub issues.
