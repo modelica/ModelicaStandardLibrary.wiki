@@ -38,7 +38,7 @@ git rev-parse --short HEAD
 git status --porcelain --untracked-files=no
 ```
 
-to determine the Git revision and Git URL of the repository under test.
+to determine the Git URL, the Git revision and the git status of the repository under test.
 
 2. Set up the date utility tool
 
