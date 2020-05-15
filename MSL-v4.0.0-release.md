@@ -9,6 +9,7 @@ Here's the proposed schedule for MSL v4.0.0
 - [x] 2020-03-11: release of MSL v4.0.0-beta.2, creation and upload of reference results
 - [x] 2020-05-04: release of MSL v4.0.0-rc.1, voting announcement, rerun regression testing
 - [x] 2020-05-05: upload of the reference results
+- [ ] 2020-05-15: release of MSL v4.0.0-rc.2, voting announcement, rerun regression testing of Modelica.Fluid.Examples.TraceSubstances.RoomCO2WithControls
 - [ ] 2020-05-18: start of voting (among MAP-Lib members) to accept the MSL v4.0.0-rc.1 as new (major) MSL release
 - [ ] 2020-05-27: final release and MA approval during the MA Assembly meeting
 
