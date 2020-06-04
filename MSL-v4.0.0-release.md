@@ -11,7 +11,7 @@ Here's the proposed schedule for MSL v4.0.0
 - [x] 2020-05-05: upload of the reference results
 - [x] 2020-05-15: release of MSL v4.0.0-rc.2, voting announcement, rerun regression testing of Modelica.Fluid.Examples.TraceSubstances.RoomCO2WithControls
 - [x] 2020-05-27: start of voting (among MAP-Lib members) to accept the MSL v4.0.0-rc.2 as new (major) MSL release
-- [ ] 2020-06-04: final release
+- [x] 2020-06-04: final release
 - [ ] 2020-0x-xx: MA approval
 
 The idea is, that we'll also deliver a MSL v3.2.3+build.4 at the same time (with a similar schedule) consisting of all the back-ported bug-fixes from master branch.
