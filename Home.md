@@ -5,7 +5,6 @@ This Wiki collects information how to further develop and maintain this reposito
 ## Development overview
 
   * **[Library Officers Overview](Library-Officers-Overview)** (incl. guide to contribution)
-  * [Guidelines for version management starting from MSL v4.0.0](https://doc.modelica.org/Modelica%204.0.0/Resources/helpOM/Modelica.UsersGuide.ReleaseNotes.VersionManagement.html) and further [clarification comments](https://github.com/modelica/ModelicaStandardLibrary/issues/3461)
   * [MSL sub-library proposals](Requirements-and-Review-of-candidates-for-MSL)
   * Source code management
     * [GUI clients for git on Windows](GUI-Clients-for-Windows)
