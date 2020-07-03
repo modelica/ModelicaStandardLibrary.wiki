@@ -1,6 +1,6 @@
 # Schedule
 
-Here's the proposed schedule for MSL v4.0.0
+Here's the schedule for releasing MSL v4.0.0
 
 - [x] 2020-01-29: feature freeze
 - [x] 2020-02-03: release of MSL v4.0.0-alpha.1
