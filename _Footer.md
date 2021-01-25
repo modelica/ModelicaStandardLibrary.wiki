@@ -1,1 +1,1 @@
-<img src="https://github.com/modelica/MA-Logos/blob/master/HighRes/Modelica_Libraries.jpg?sanitize=true" width="80px">
+<img src="https://github.com/modelica/ModelicaStandardLibrary/raw/master/Modelica/Resources/Images/Logos/Modelica_Libraries.svg?sanitize=true" width="80px">
