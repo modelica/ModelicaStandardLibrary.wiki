@@ -1,6 +1,6 @@
 # Documentation
 
-MSL regression testing started in 2014. See [#1392](https://github.com/modelica/ModelicaStandardLibrary/issues/1392) and [MSLRegressionTesting.pdf](https://svn.modelica.org/projects/ModelicaDesign/trunk/MeetingMinutesMaterial/min82_2014_Lund/Slides-and-Documents/MSLRegressionTesting.pdf) for the documentation.
+MSL regression testing started in 2014. See [#1392](https://github.com/modelica/ModelicaStandardLibrary/issues/1392) and [MSLRegressionTesting.pdf](./MSLRegressionTesting.pdf) for the documentation.
 
 # Steps
 
