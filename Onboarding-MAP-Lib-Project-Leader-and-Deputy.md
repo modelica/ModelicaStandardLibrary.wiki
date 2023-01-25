@@ -11,7 +11,7 @@ You simply can check (in Wiki editing modus) the individual items while you are 
 - [ ] Make sure you signed the MA CLA
 - [ ] Make sure you become a MAP-Lib member
 - [ ] Create a GitHub account and tell the MA webmaster to add you to the Modelica organization at GitHub and give you the necessary right and roles
-- [ ] Update (annex 4 of the project rules](https://github.com/modelica/MAP-LIB_ProjectRules/blob/master/MAP-LIB_ProjectRules.md#annex-4-project-leader-and-project-deputy)
+- [ ] Update [annex 4 of the project rules](https://github.com/modelica/MAP-LIB_ProjectRules/blob/master/MAP-LIB_ProjectRules.md#annex-4-project-leader-and-project-deputy)
 
 ## General onboarding topics on software development
 
@@ -66,6 +66,11 @@ You simply can check (in Wiki editing modus) the individual items while you are 
 - [ ] Understand the importance of clear and detailed release notes when updating software versions
 
 ## MAP-Lib specific onboarding topics
+
+### Organizational
+
+- Follow the [project rules](https://github.com/modelica/MAP-LIB_ProjectRules)
+- You can use email or [MAP-Lib team discussions](https://github.com/orgs/modelica/teams/map-lib) for internal communication
 
 ### MSL generally
 
