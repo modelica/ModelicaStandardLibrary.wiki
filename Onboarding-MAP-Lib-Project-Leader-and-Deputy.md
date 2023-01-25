@@ -1,4 +1,4 @@
-# Onboarding MAP-Lib Project Leader and Deputy
+# Welcome
 
 Welcome to MAP-Lib - the people who are involved with the development and maintenance of the Modelica Standard Library (MSL)!
 
