@@ -131,13 +131,13 @@ Several workflows have been established for working with GitHub MSL.
   2. Branch of a new branch, say maint/4.1.x from master for MSL v4.1.0, v4.1.1 etc releases, and create tags at the new maint branch.
      - Advantage: Parallel development is still possible
 	 - Disadvantage: Any new fixes found later during testing etc. need to be back-ported to the main development branch
-  - So far, we went for option 1, but option 2 seems the cleaner approach.
-- The release checks and release workflow is already documented in the Wiki
+  - So far, we went for option i, but option ii seems the cleaner approach.
+- The release checks and release workflow are already documented in the Wiki
 - The auto-generated release notes of resolved GitHub issues can be created by script Generate-ReleaseNotes.py or the corresponding GitHub Action. Unfortunately, it is broken, with a quick-fix available by [#3999](https://github.com/modelica/ModelicaStandardLibrary/pull/3999). There might be more sustainable solutions using custom Docker containers in the future.
 - Library comparison (see for example [MSL v4.0.0 vs. MSL 3.2.3](https://doc.modelica.org/Modelica%204.0.0/Resources/Documentation/Version-4.0.0/DifferencesTo323.html)) is run in Dymola
 - The manually edited release notes require careful editing and selecting the relevant changes. See [MSL v4.0.0](https://doc.modelica.org/Modelica%204.0.0/Resources/helpDymola/Modelica_UsersGuide_ReleaseNotes.html#Modelica.UsersGuide.ReleaseNotes.Version_4_0_0) for an example how to edit the corresponding table
   - Table of new libraries
-  - Table of new components in exiting libraries
+  - Table of new components in existing libraries
   - Table of updated components (in a backward compatible way)
   - Table of updated component (in a backward incompatible way, only for major releases)
   - Table of critical bug-fixes, i.e., errors that could lead to wrong simulation results
