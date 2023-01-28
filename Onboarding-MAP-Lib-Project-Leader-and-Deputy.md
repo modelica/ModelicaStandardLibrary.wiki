@@ -3,7 +3,7 @@
 Welcome to MAP-Lib - the people who are involved with the development and maintenance of the Modelica Standard Library (MSL)!
 
 To give you a smooth start as Project Leader or Deputy we created this bullet list with the important topics, concepts and workflows.
-You simply can check (in Wiki editing modus) the individual items while you are on it.
+You simply can check (in Wiki editing mode) the individual items while you are on it.
 
 ## Formal things first
 
