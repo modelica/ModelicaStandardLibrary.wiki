@@ -10,7 +10,7 @@ You simply can check (in Wiki editing mode) the individual items while you are o
 - [ ] Make sure you are an individual MA member, see the [project rules](https://github.com/modelica/MAP-LIB_ProjectRules/blob/master/MAP-LIB_ProjectRules.md#513-project-leader-and-project-deputy)
 - [ ] Make sure you signed the MA CLA
 - [ ] Make sure you become a MAP-Lib member
-- [ ] Create a GitHub account and tell the MA webmaster to add you to the Modelica organization at GitHub and give you the necessary right and roles
+- [ ] Create a GitHub account and tell the MA webmaster to add you to the Modelica organization at GitHub and give you the necessary rights and roles
 - [ ] Update [annex 4 of the project rules](https://github.com/modelica/MAP-LIB_ProjectRules/blob/master/MAP-LIB_ProjectRules.md#annex-4-project-leader-and-project-deputy)
 
 ## General onboarding topics on software development
