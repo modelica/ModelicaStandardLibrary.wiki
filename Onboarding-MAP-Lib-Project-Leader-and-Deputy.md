@@ -108,7 +108,7 @@ Several workflows have been established for working with GitHub MSL.
 
 ### MSL development
 
-- Obviously, there is a development conflict here, if both `MSL4.1.0` and `MSL5.0.0` are to developed at the same branch: master.
+- Obviously, there is a development conflict here, if both `MSL4.1.0` and `MSL5.0.0` are developed at the same branch: master.
   - Until now we got around this development conflict by not merging any backward incompatible commits.
   - Hopefully, the master branch (as of commit [89d5175](https://github.com/modelica/ModelicaStandardLibrary/commit/89d5175dea8b668624c90dbd019cca4bd3f1f5bb)) is still backward compatible to MSL v4.0.0, such that a potential new MSL release is a minor release, and not a major release.
   - You can convince yourself: So far there are no closed issues targeting milestone `MSL5.0.0`.
