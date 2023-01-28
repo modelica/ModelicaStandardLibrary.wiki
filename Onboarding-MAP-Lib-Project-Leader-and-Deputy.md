@@ -96,8 +96,8 @@ Several workflows have been established for working with GitHub MSL.
   - `documentation` is to be set if only the [Documentation annotation](https://doc.modelica.org/Modelica%204.0.0/Resources/helpOM/ModelicaReference.Annotations.Documentation.html) or a [DocumentationClass](https://doc.modelica.org/Modelica%204.0.0/Resources/helpOM/ModelicaReference.Annotations.DocumentationClass.html) is affected, for example for updating the user guides
   - `invalid`, `duplicate` or `wontfix` are set for closed issues and pull requests that did not contribute to the development
 - [Milestones](https://github.com/modelica/ModelicaStandardLibrary/milestones) are used to target the developments
-  - `MSL5.0.0` is the next major (i.e. backward incompatible) MSL release - also to be tagged from master branch
-  - `MSL4.1.0` is the next minor MSL release - to be branched/tagged from master branch
+  - `MSL5.0.0` is the next major (i.e. backward incompatible) MSL release - to be branched/tagged from master branch
+  - `MSL4.1.0` is the next minor MSL release - also to be branched/tagged from master branch
   - `MSL4.0.1` is the next patch MSL v4 release - to be branched/tagged from the maint/4.0.x branch
   - `MSL3.2.3+maint` is the next patch MSL v3.2.3 release - to be tagged from the maint/3.2.3 branch
   - `maintenance` is used for all other tasks, e.g., when updating administrative files like the .gitignore file
