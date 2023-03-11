@@ -1,4 +1,4 @@
-# Welcome @tbeu
+# Welcome [@TManikantan](https://github.com/TManikantan)
 
 Welcome to MAP-Lib - the people who are involved with the development and maintenance of the Modelica Standard Library (MSL)!
 
