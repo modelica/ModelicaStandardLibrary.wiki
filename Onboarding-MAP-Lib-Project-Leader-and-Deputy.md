@@ -90,8 +90,8 @@ Several workflows have been established for working with GitHub MSL.
 - The summary of issues and pull requests is relevant. Since this summary is the input for the auto-generated release notes it should be representative from a user's perspective. Here's how it looked for latest MSL v4.0.0: [Auto-generated release notes for resolved GitHub issues and pull requests](https://doc.modelica.org/Modelica%204.0.0/Resources/Documentation/Version-4.0.0/ResolvedGitHubIssues.html)
 - [Labels](https://github.com/modelica/ModelicaStandardLibrary/labels) are used to categorize the issues and pull requests. You can check the label comments how they are meant to be used: Some examples:
   - The `bug` label especially also means, that this pull request shall be back-ported (using git cherry-picking if possible) to other active maintenance branches
-  - A priority labels `P: prio` usually has no further effect.
-  - A library label `P: library` categorizes the relevant libraries the issue relates to. If no library label is set, the MSL generally is affected by the corresponding issue or pull request.
+  - A priority label `P: prio` usually has no further effect.
+  - A library label `L: library` categorizes the relevant libraries the issue relates to. If no library label is set, the MSL generally is affected by the corresponding issue or pull request.
   - `enhancement` is meant to be a new feature
   - `documentation` is to be set if only the [Documentation annotation](https://doc.modelica.org/Modelica%204.0.0/Resources/helpOM/ModelicaReference.Annotations.Documentation.html) or a [DocumentationClass](https://doc.modelica.org/Modelica%204.0.0/Resources/helpOM/ModelicaReference.Annotations.DocumentationClass.html) is affected, for example for updating the user guides
   - `invalid`, `duplicate` or `wontfix` are set for closed issues and pull requests that did not contribute to the development
