@@ -4,7 +4,8 @@ Here's the schedule for releasing MSL v4.1.0
 
 - [X] 2024-01-12: Feature freeze, no new PRs can be opened
 - [ ] 2024-01-12 to 2024-02-02: close PRs that only need a review, all other PRs are moved to 4.2.0; regression testing with Dymola against results obtained with 4.0.0 is performed 
-- [ ] 2024-02-02: Branch off development branch as maint/4.1.x and tagged as v4.1.0-alpha.1
+- [x] 2024-01-23: Branch off development branch as maint/4.1.x and tagged as v4.1.0-alpha.1
+- [ ] 2024-02-02: Tag v4.1.0-beta.1
 - [ ] 2024-02-02 - 2024-02-23 regression testing by tool vendors
 - [ ] 2024-02-23: Maintenance tagged as v4.1.0-rc.1, announcement for voting, rerun regression testing
 - [ ] 2024-03-08: start of voting (among MAP-Lib members) to accept the MSL v4.1.0-rc.1 as new MSL release
