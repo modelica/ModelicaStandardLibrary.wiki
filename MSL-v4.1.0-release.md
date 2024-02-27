@@ -12,6 +12,8 @@ Here's the schedule for releasing MSL v4.1.0
 - [ ] 2024-04-17: start of voting (among MAP-Lib members) to accept the MSL v4.1.0-rc.1 as new MSL release
 - [ ] 2024-04-24: MA approval and MSL 4.1.0 release
 
+# Useful links
+
 - Open pull requests: https://tinyurl.com/openpulls410
 - Open issues: https://tinyurl.com/openissue410
   - Especially, open features: https://tinyurl.com/openfeatures410
