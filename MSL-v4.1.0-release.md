@@ -16,4 +16,6 @@ Here's the schedule for releasing MSL v4.1.0
   - Especially, open features: https://tinyurl.com/openfeatures410
   - Especially, regressions: https://tinyurl.com/regressions410
 - [Overview of regression tests against 4.0.0](https://www.ltx.de/download/MA/Compare_MSL_v4.1.0/comparison_report_overview.html) run by LTX with Dymola
-- [Detailed report of regression tests against 4.0.0](https://www.ltx.de/download/MA/Compare_MSL_v4.1.0/Compare/Modelica/testrun_report.html) run by LTX with Dymola
+- [Detailed report of regression tests against 4.0.0](https://www.ltx.de/download/MA/Compare_MSL_v4.1.0/Compare/Modelica/testrun_report.html) run by LTX
+- Regressions between 4.1.0 and 4.0.0, [classified by sub-library](https://github.com/modelica/ModelicaStandardLibrary/issues?q=is%3Aissue+is%3Aopen+regressions)
+ with Dymola
