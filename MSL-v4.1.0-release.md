@@ -12,6 +12,17 @@ Here's the schedule for releasing MSL v4.1.0
 - [ ] 2024-04-17: start of voting (among MAP-Lib members) to accept the MSL v4.1.0-rc.1 as new MSL release
 - [ ] 2024-04-24: MA approval and MSL 4.1.0 release
 
+# Process for handling 4.0.0 -> 4.1.0 regressions
+- Reference results for 4.0.0 are stored in https://github.com/modelica/MAP-LIB_ReferenceResults/. For each model, the creation.txt file documents which simulation settings were used to generate the results
+- Reference results for 4.1.0 are stored in https://github.com/modelica/MAP-LIB_ReferenceResults/tree/v4.1.0
+- Regression testing is run on LTX servers, results are reported [here](https://www.ltx.de/download/MA/Compare_MSL_v4.1.0/comparison_report_overview.html), first the results obtained with the simulation settings contained in creation.txt, then the results obtained with the simulation settings of the respective version experiment annotation
+- Regressions are reported by sub-library in [these issues](https://github.com/modelica/ModelicaStandardLibrary/issues?q=is%3Aissue+is%3Aopen+regressions).
+- Library officers should go through each model and:
+  - identify the cause of regression and document it
+  - if there is a good reason for the regression (e.g. a bug was fixed), write "@GallLeo Please update reference". LTX will update the reference files in https://github.com/modelica/MAP-LIB_ReferenceResults/tree/v4.1.0 and check the checkbox. This will be later documented in the release notes
+  - if there is a need to fix the MSL code, open an issue and resolve it. It will be resolved when the fix is pushed both to master and maint/v.4.1.0, then the library officer can check the checkbox.
+- When all references are resolved, tool vendors can start with their regression testing. They can already do it now using results from https://github.com/modelica/MAP-LIB_ReferenceResults/tree/v4.1.0, disregarding regressions that show up in the [regression reports](https://www.ltx.de/download/MA/Compare_MSL_v4.1.0/)
+
 # Useful links
 
 - Open pull requests: https://tinyurl.com/openpulls410
