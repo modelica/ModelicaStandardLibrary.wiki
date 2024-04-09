@@ -19,6 +19,8 @@ Here's the schedule for releasing MSL v4.1.0
 - Regressions are reported by sub-library in [these issues](https://github.com/modelica/ModelicaStandardLibrary/issues?q=is%3Aissue+is%3Aopen+regressions).
 - Library officers should go through each model and:
   - identify the cause of regression and document it
+    Possible reasons for regressions have been created by git bisect: [Modelica](https://ltx.de/download/MA/20240409_Modelica_Regressions_git_bisect.json), [ModelicaTest](https://ltx.de/download/MA/20240409_ModelicaTest_Regressions_git_bisect.json)
+
   - if there is a good reason for the regression (e.g. a bug was fixed), write "@GallLeo Please update reference". LTX will update the reference files in https://github.com/modelica/MAP-LIB_ReferenceResults/tree/v4.1.0 and check the checkbox. This will be later documented in the release notes
   - if there is a need to fix the MSL code, open an issue and resolve it. It will be resolved when the fix is pushed both to master and maint/v.4.1.0, then the library officer can check the checkbox.
 - When all references are resolved, tool vendors can start with their regression testing. They can already do it now using results from https://github.com/modelica/MAP-LIB_ReferenceResults/tree/v4.1.0, disregarding regressions that show up in the [regression reports](https://www.ltx.de/download/MA/Compare_MSL_v4.1.0/)
