@@ -6,12 +6,12 @@ Here's the schedule for releasing MSL v4.1.0
 - [ ] 2024-01-12 to 2024-02-02: close PRs that only need a review, all other PRs are moved to 4.2.0; regression testing with Dymola against results obtained with 4.0.0 is performed 
 - [x] 2024-01-23: Branch off development branch as maint/4.1.x and tagged as v4.1.0-alpha.1
 - [x] 2024-02-09: Tag v4.1.0-beta.1
-- [ ] 2024-06-14: Tab v4.1.0-beta.2
-- [ ] 2024-02-02 - 2024-07-02 resolve issues with 4.0.0 - 4.1.0 regression testing and finalize 4.1.0 reference files
-- [ ] 2024-03-19 - 2024-07-02 regression testing by tool vendors
-- [ ] 2024-09-01?: Maintenance tagged as v4.1.0-rc.1, announcement for voting, rerun regression testing
-- [ ] 2024-09-15?: start of voting (among MAP-Lib members) to accept the MSL v4.1.0-rc.1 as new MSL release
-- [ ] 2024-10-01?: MA approval and MSL 4.1.0 release
+- [ ] 2024-02-02 - 2024-09-20 resolve issues with 4.0.0 - 4.1.0 regression testing and finalize 4.1.0 reference files
+- [ ] 2024-09-20: Tag v4.1.0-beta.2
+- [ ] 2024-09-20 - 2024-10-04 regression testing by tool vendors
+- [ ] 2024-10-04?: Maintenance tagged as v4.1.0-rc.1, announcement for voting, rerun regression testing
+- [ ] 2024-10-20?: start of voting (among MAP-Lib members) to accept the MSL v4.1.0-rc.1 as new MSL release
+- [ ] 2024-11-05?: MA approval and MSL 4.1.0 release
 
 # Process for handling 4.0.0 -> 4.1.0 regressions
 - Reference results for 4.0.0 are stored in https://github.com/modelica/MAP-LIB_ReferenceResults/. For each model, the creation.txt file documents which simulation settings were used to generate the results
