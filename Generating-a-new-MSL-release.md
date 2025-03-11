@@ -1,5 +1,11 @@
 When creating a new release then these are the normal steps one should take. The guidelines below take `v4.0.0` as an example version.
 
+## Embedded documentation
+
+The release notes for the new version should be added to Modelica.UsersGuide.ReleaseNotes, as well as the linked modelicadifferences.html file and ResolvedGitHubIssues.pdf file.
+
+The main page of the library documentation should also be added, with updated information.
+
 ## Manual work flow
 1. Checkout the `master` branch and make sure it is in sync with the official `upstream` repository https://github.com/modelica/ModelicaStandardLibrary
    ```sh
