@@ -40,3 +40,8 @@ When creating a new release then these are the normal steps one should take. The
 
 ## Automated generation
 All the steps above can be automated using scripts provided in https://github.com/modelica-tools/msl-release.
+
+
+## Online information
+
+[doc.modelica.org](https://doc.modelica.org/) should be updated to the latest released version
