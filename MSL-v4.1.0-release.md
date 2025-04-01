@@ -3,15 +3,16 @@
 Here's the schedule for releasing MSL v4.1.0
 
 - [X] 2024-01-12: Feature freeze, no new PRs can be opened
-- [ ] 2024-01-12 to 2024-02-02: close PRs that only need a review, all other PRs are moved to 4.2.0; regression testing with Dymola against results obtained with 4.0.0 is performed 
-- [x] 2024-01-23: Branch off development branch as maint/4.1.x and tagged as v4.1.0-alpha.1
-- [x] 2024-02-09: Tag v4.1.0-beta.1
-- [ ] 2024-02-02 - 2025-03-11 resolve issues with 4.0.0 - 4.1.0 regression testing, resolve bugs, and finalize 4.1.0 reference files
-- [ ] 2025-03-11: Tag v4.1.0-beta.2
-- [ ] 2025-03-11: - 2025-03-25 regression testing by tool vendors
-- [ ] 2025-03-25: Maintenance tagged as v4.1.0-rc.1, announcement for voting, rerun regression testing if necessary
-- [ ] 2025-03-25: start of voting (among MAP-Lib members) to accept the MSL v4.1.0-rc.1 as new MSL release
-- [ ] 2024-04-08: MA approval and MSL 4.1.0 release
+- [X] 2024-01-12 to 2024-02-02: close PRs that only need a review, all other PRs are moved to 4.2.0; regression testing with Dymola against results obtained with 4.0.0 is performed 
+- [X] 2024-01-23: Branch off development branch as maint/4.1.x and tagged as v4.1.0-alpha.1
+- [X] 2024-02-09: Tag v4.1.0-beta.1
+- [X] 2024-02-02 - 2025-03-11 resolve issues with 4.0.0 - 4.1.0 regression testing, resolve bugs, and finalize 4.1.0 reference files
+- [X] 2025-03-11: Tag v4.1.0-beta.2
+- [ ] 2025-03-11 - 2025-04-15 regression testing by tool vendors and library developers
+- [ ] 2025-04-15: Maintenance tagged as v4.1.0-rc.1, announcement for voting by MAP-Lib members
+- [ ] 2025-04-15-2025-04-29: MAP-Lib voting
+- [ ] 2025-04-29: MAP-Lib approval and announcement for voting by MA
+- [ ] 2025-05-06: MA approval and final MSL 4.1.0 release
 
 # Process for handling 4.0.0 -> 4.1.0 regressions
 - Reference results for 4.0.0 are stored in https://github.com/modelica/MAP-LIB_ReferenceResults/. For each model, the creation.txt file documents which simulation settings were used to generate the results
